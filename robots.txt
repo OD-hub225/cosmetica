@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cosmetica/_src/
+
+Sitemap: https://od-hub225.github.io/cosmetica/sitemap.xml

@@ -1,0 +1,14 @@
+{
+  "name": "Cosmetica Care",
+  "short_name": "Cosmetica",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8efe4",
+  "theme_color": "#2a1409",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
