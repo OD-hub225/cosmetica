@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 3 183 31" fill="currentColor" role="img" aria-label="cosmetica">
+  <!-- Two rules over the word; they break around the t (its crossbar is the lower rule) and the i (its dot sits in the lower rule) -->
+  <rect x="3" y="3" width="118.5" height="1.8"/>
+  <rect x="3" y="7.13" width="118.5" height="2.74"/>
+  <rect x="141.3" y="3" width="44.7" height="1.8"/>
+  <rect x="141.3" y="7.13" width="44.7" height="2.74"/>
+  <rect x="123.33" y="7.13" width="9.34" height="2.74"/>
+  <circle cx="136.6" cy="8.5" r="1.55"/>
+  <!-- c -->
+  <path d="M23.85 19.9A10.7 10.7 0 1 0 23.85 26.7H20.83A7.9 7.9 0 1 1 20.83 19.9Z"/>
+  <!-- e -->
+  <path d="M121.44 23.3A10.72 10.72 0 1 0 120.54 27.6H117.37A7.92 7.92 0 1 1 118.64 23.3Z"/>
+  <rect x="101" y="21.93" width="20.44" height="2.74"/>
+  <!-- c -->
+  <path d="M162.18 19.9A10.7 10.7 0 1 0 162.18 26.7H159.16A7.9 7.9 0 1 1 159.16 19.9Z"/>
+  <g fill="none" stroke="currentColor" stroke-width="2.8">
+    <!-- o -->
+    <circle cx="36.9" cy="23.3" r="9.4"/>
+    <!-- s -->
+    <path d="M64.6 18.6A6.1 4.5 0 0 0 52.4 18.6C52.4 23.2 65.15 23.25 65.15 27.85A6.65 4.75 0 0 1 51.85 27.85V27.3"/>
+    <!-- m -->
+    <path d="M71.6 13.3V33.4M71.6 18.7A5.9 4.55 0 0 1 83.4 18.7V33.4M83.4 18.7A5.975 4.55 0 0 1 95.35 18.7V33.4"/>
+    <!-- t -->
+    <path d="M127.17 3V29.2Q127.17 32 130.2 32H132.7"/>
+    <!-- i -->
+    <path d="M136.6 13.3V33.4"/>
+    <!-- a -->
+    <circle cx="175.03" cy="23.3" r="9.3"/>
+    <path d="M184.65 13.3V33.6"/>
+  </g>
+</svg>

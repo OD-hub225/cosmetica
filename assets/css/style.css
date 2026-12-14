@@ -69,10 +69,9 @@ em.accent { font-family: var(--f-serif); font-style: italic; font-weight: 400; l
 .dir-icon { display: inline-block; }
 [dir="rtl"] .dir-icon { transform: scaleX(-1); }
 
-/* ---------- Logo (wordmark echoes the double overline on pack) ---------- */
-.logo { display: inline-flex; flex-direction: column; align-items: stretch; gap: 3px; font-weight: 300; font-size: 25px; letter-spacing: .02em; line-height: 1; direction: ltr; }
-.logo::before { content: ""; height: 5px; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; margin-inline: 1px; }
-.logo span { display: block; }
+/* ---------- Logo (Cosmetica's own wordmark, as on pack and Instagram) ---------- */
+.logo { display: inline-flex; align-items: center; line-height: 0; direction: ltr; }
+.logo-mark { display: block; width: 136px; height: auto; aspect-ratio: 183 / 31; fill: currentColor; overflow: visible; }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -414,7 +413,8 @@ em.accent { font-family: var(--f-serif); font-style: italic; font-weight: 400; l
 /* ---------- Footer ---------- */
 .footer { background: var(--choc); color: rgba(248, 239, 228, .74); padding: clamp(60px, 7vw, 90px) 0 96px; font-size: 14.5px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
-.footer .logo { color: var(--cream); font-size: 32px; }
+.footer .logo { color: var(--cream); }
+.footer .logo-mark { width: 184px; }
 .footer .tagline { margin-top: 18px; max-width: 22em; }
 .footer h4 { color: var(--cream); font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 16px; }
 [dir="rtl"] .footer h4 { letter-spacing: 0; font-size: 14px; }
@@ -569,6 +569,7 @@ main > section, .statement, .cta-final, .footer { overflow-x: clip; }
   .pm-body { overflow: visible; }
 }
 @media (max-width: 720px) {
+  .logo-mark { width: 118px; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .collection { grid-template-columns: 1fr; }
   .collection .card-media { min-height: 260px; height: 260px; }
